@@ -1,0 +1,12 @@
+{{
+  "name": "kuch bhi",
+  "version": "1.0.0",
+  "description": "Simple Aternos Auto Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.1"
+  }
+}
